@@ -1,0 +1,17 @@
+
+### 1. Ajouter un objet perdu
+POST http://localhost:8080/api/objets
+Content-Type: application/json
+
+{
+  "nom": "Telephone Samsung",
+  "categorie": "Electronique",
+  "lieu": "Bibliotheque",
+  "dateDeclaration": "2026-12-04",
+  "statut": "PERDU",
+  "description": "Telephone noir oublie sur une table"
+}
+
+### 2. Afficher tous les objets
+GET http://localhost:8080/api/objets
+Accept: application/json

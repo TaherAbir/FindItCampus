@@ -1,0 +1,30 @@
+cest<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<objets>
+    <objet>
+        <id>5</id>
+        <nom>Sac de test SOAP</nom>
+        <categorie>Accessoire</categorie>
+        <lieu>Salle informatique</lieu>
+        <dateDeclaration>2026-12-04</dateDeclaration>
+        <statut>TROUVE</statut>
+        <description>Objet ajoute pour tester le service SOAP</description>
+    </objet>
+    <objet>
+        <id>2</id>
+        <nom>Portefeuille marron</nom>
+        <categorie>Accessoire</categorie>
+        <lieu>Salle de cours</lieu>
+        <dateDeclaration>2026-12-04</dateDeclaration>
+        <statut>TROUVE</statut>
+        <description>Portefeuille retrouve pres du tableau</description>
+    </objet>
+    <objet>
+        <id>1</id>
+        <nom>Telephone Samsung</nom>
+        <categorie>Electronique</categorie>
+        <lieu>Bibliotheque</lieu>
+        <dateDeclaration>2026-12-04</dateDeclaration>
+        <statut>PERDU</statut>
+        <description>Telephone noir oublie sur une table</description>
+    </objet>
+</objets>
